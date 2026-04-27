@@ -1,0 +1,304 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17202a;
+  background: #edf2f7;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.appShell {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 1fr);
+  gap: 24px;
+  min-height: calc(100vh - 48px);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #24746b;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 42px);
+  line-height: 1.05;
+}
+
+.description {
+  margin: 18px 0 10px;
+  color: #566579;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.status {
+  min-height: 44px;
+  margin: 0 0 24px;
+  color: #344154;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.sidebar,
+.viewer {
+  background: #ffffff;
+  border: 1px solid #d8e0ea;
+  border-radius: 8px;
+  box-shadow: 0 18px 45px rgba(38, 54, 71, 0.14);
+}
+
+.sidebar {
+  padding: 28px;
+}
+
+.viewer {
+  padding: 24px;
+}
+
+.fileList {
+  display: grid;
+  gap: 10px;
+}
+
+.fileCard {
+  width: 100%;
+  padding: 14px;
+  text-align: left;
+  border: 1px solid #d8e0ea;
+  border-radius: 8px;
+  background: #f8fbfd;
+  cursor: pointer;
+}
+
+.fileCard.selected {
+  border-color: #216e64;
+  background: #eef8f6;
+}
+
+.fileName,
+.fileMeta {
+  display: block;
+}
+
+.fileName {
+  font-weight: 700;
+  color: #17202a;
+}
+
+.fileMeta {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.badge-idle {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.badge-running {
+  background: #fff3c4;
+  color: #8a5a00;
+}
+
+.badge-completed {
+  background: #d7f5e8;
+  color: #0f6d53;
+}
+
+.badge-failed {
+  background: #fde2e2;
+  color: #9f1239;
+}
+
+.progressWrap {
+  margin-top: 10px;
+}
+
+.progressBar {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #dbe7ee;
+  overflow: hidden;
+}
+
+.progressBar.large {
+  height: 10px;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #216e64, #2e8e81);
+}
+
+.progressMeta,
+.detailProgressTop,
+.detailProgressBottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.progressMeta {
+  margin-top: 6px;
+}
+
+.previewPanel {
+  min-height: 320px;
+  background: #0f172a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.previewMedia {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: #0f172a;
+}
+
+.audioPreview {
+  min-height: 120px;
+  padding: 24px;
+}
+
+.actionRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.primaryButton,
+.secondaryLink {
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.primaryButton {
+  border: 0;
+  color: #ffffff;
+  background: #216e64;
+  cursor: pointer;
+}
+
+.primaryButton:disabled {
+  cursor: not-allowed;
+  background: #94a3b8;
+}
+
+.secondaryLink {
+  color: #18584f;
+  background: #edf7f5;
+  border: 1px solid #c7e8e1;
+}
+
+.assetsPanel {
+  margin-top: 24px;
+}
+
+.assetsPanel h2 {
+  margin: 0 0 16px;
+  font-size: 22px;
+}
+
+.detailProgress {
+  margin-bottom: 16px;
+  padding: 14px;
+  border: 1px solid #d8e0ea;
+  border-radius: 8px;
+  background: #f8fbfd;
+}
+
+.detailProgressTop {
+  margin-bottom: 10px;
+}
+
+.detailProgressBottom {
+  margin-top: 8px;
+}
+
+.assetGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.assetCard {
+  min-height: 88px;
+  padding: 14px;
+  border: 1px solid #d8e0ea;
+  border-radius: 8px;
+  background: #f8fbfd;
+  color: #17202a;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.assetCard.highlight {
+  border-color: #216e64;
+  background: #eef8f6;
+}
+
+.assetCard.disabled {
+  opacity: 0.65;
+}
+
+.emptyState {
+  min-height: 320px;
+  display: grid;
+  place-items: center;
+  color: #64748b;
+}
+
+.primaryButton:focus-visible,
+.secondaryLink:focus-visible,
+.fileCard:focus-visible,
+.assetCard:focus-visible {
+  outline: 3px solid #86d6ca;
+  outline-offset: 3px;
+}
+
+@media (max-width: 960px) {
+  .appShell {
+    grid-template-columns: 1fr;
+  }
+
+  .assetGrid {
+    grid-template-columns: 1fr;
+  }
+}

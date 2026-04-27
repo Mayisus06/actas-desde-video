@@ -1,0 +1,21 @@
+{
+  "name": "video-transcriber",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "serve": "node server.js",
+    "build": "vite build",
+    "process": "node workflow.js",
+    "transcribe:local": "whisper audio.mp3 --language Spanish --model base --output_format txt",
+    "transcribe:fast": "whisper audio.mp3 --language Spanish --model tiny --output_format txt"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "jspdf": "^3.0.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "vite": "^6.2.0"
+  }
+}

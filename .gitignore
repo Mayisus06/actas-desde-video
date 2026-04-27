@@ -1,0 +1,16 @@
+node_modules/
+.env
+chunks/
+transcript.txt
+transcript.partial.txt
+dist/
+media/
+processed/
+output/
+output-test/
+transcript-parts/
+*.log
+*.err.log
+audio.txt
+ACTA.md
+ACTA.pdf
